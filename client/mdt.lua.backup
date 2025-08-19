@@ -1,7 +1,7 @@
 local RSGCore = exports['rsg-core']:GetCoreObject()
 local MDTOpen = false
 local MDTData = {}
-lib.locale()
+
 
 ------------------------------------------
 -- Open MDT

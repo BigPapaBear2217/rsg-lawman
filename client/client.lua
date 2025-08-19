@@ -6,7 +6,7 @@ local lastHealth = 0
 local lastPedHealth = {} 
 local lastAlertTime = 0 
 local alertCooldown = 5000 
-lib.locale()
+
 
 ------------------------------------
 -- prompts and blips if needed
