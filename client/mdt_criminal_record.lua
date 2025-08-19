@@ -1,6 +1,6 @@
 -- Criminal Record Client-side Functions
 local RSGCore = exports['rsg-core']:GetCoreObject()
-lib.locale()
+
 
 ------------------------------------------
 -- View Criminal Record with Add Option

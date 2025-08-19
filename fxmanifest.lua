@@ -4,6 +4,7 @@ game 'rdr3'
 
 description 'rsg-lawman'
 version '2.0.2'
+ox_lib 'locale'
 
 shared_scripts {
     '@ox_lib/init.lua',
