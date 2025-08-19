@@ -1,6 +1,6 @@
 local RSGCore = exports['rsg-core']:GetCoreObject()
 local oxmysql = exports['oxmysql']
-lib.locale()
+
 
 ------------------------------------------
 -- MDT Callbacks

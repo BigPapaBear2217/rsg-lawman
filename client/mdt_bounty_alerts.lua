@@ -1,6 +1,6 @@
 -- Bounty Alerts Client Functions
 local RSGCore = exports['rsg-core']:GetCoreObject()
-lib.locale()
+
 
 ------------------------------------------
 -- Open Bounty Alerts Menu

@@ -1,6 +1,6 @@
 -- Pay Citation Client-side Functions
 local RSGCore = exports['rsg-core']:GetCoreObject()
-lib.locale()
+
 
 ------------------------------------------
 -- View Citations with Pay Option

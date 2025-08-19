@@ -1,7 +1,7 @@
 -- Bounty Alerts Server Functions
 local RSGCore = exports['rsg-core']:GetCoreObject()
 local oxmysql = exports['oxmysql']
-lib.locale()
+
 
 ------------------------------------------
 -- Create Bounty Alert
